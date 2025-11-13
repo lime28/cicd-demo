@@ -22,7 +22,7 @@ database = []
 
 @app.get("/get-test")
 def get_test():
-    return "Hello"
+    return "have a nice day"
 
 @app.post("/post-test")
 def post_test():
